@@ -1,0 +1,100 @@
+html {
+  font-size: 22px;
+  color: rgb(128, 145, 145);
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+@keyframes fadeup {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+header, section {
+  opacity: 0;
+  animation: fadeup 1s linear forwards;
+}
+
+section:nth-of-type(1) {animation-delay: 1.2s;}
+section:nth-of-type(2) {animation-delay: 2s; }
+section:nth-of-type(3) {animation-delay: 3s; }
+section:nth-of-type(4) {animation-delay: 4s; }
+section:nth-of-type(5) {animation-delay: 5s;}
+
+
+.galeri-container {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  padding: 20px;
+}
+
+.galeri-track {
+  display: flex;
+}
+
+.galeri-set {
+  display: flex;
+  gap: 16px;
+  padding-right: 16px;
+  flex-shrink: 0;
+  animation: scrollkiri 5s linear infinite;
+}
+
+.galeri-set img {
+  height: 150px;
+  width: auto;
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+ 
+@keyframes scrollkiri {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%);}
+}
+
+.galeri-container:hover .galeri-set {
+  animation-play-state: paused;
+}
+
+
+
+
+.judul_tengah{
+    text-align: center;
+}
+
+.gambar-kiri {
+  float: left;
+  margin-right: 20px;
+}
+
+body {
+    margin: 100px;
+    padding: 100px;
+}
+
+.grid-3-kolom {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.copyright {
+  color: crimson;
+}
+
+.scroll-cepat { animation: scrollKiri 8s linear infinite;
+}
+
+#galeri-scroll:hover {animation-play-state: paused;
+}
+
+.galeri-container { overflow: hidden; }
+
+@keyframes scrollKiri { 100% { transform: translateX(-50%); } }
